@@ -1,0 +1,4 @@
+{"exported_at":"2026-12-21T08:00:00+09:00","jobs":[
+ {"id":"news","title":"ニュース確認","enabled":true,"execution_kind":"agent","schedule":{"kind":"interval","every":"3h","at":"2026-11-11T15:00:00"},"body":"新しいニュースを確認し、あれば報告する。\n## 実行時刻のガード\n- このジョブは3時間ごとに動くが、報告対象は 6時・9時・12時・15時・18時・21時（JST）の回だけ。\n- 0時・3時の回は、確認も報告もせず、そのまま終了する。"},
+ {"id":"feed-check","title":"フィード確認","enabled":true,"execution_kind":"agent","schedule":{"kind":"interval","every":"30m"},"body":"RSSを確認して新着がなければ何もせず終了する"}],
+ "hooks":[],"protected":[{"id":"news","purpose":"6時から21時の6回を見る","when_used":"日中","decision":"回数は減らさない"}]}
